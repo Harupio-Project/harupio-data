@@ -8,7 +8,7 @@
 | 파일 | 원 자료 · 저작자 | 허가 | 바꾼 것 |
 |---|---|---|---|
 | `ja-stroke-*.json` (`STROKE_B64`) | KanjiVG © Ulrich Apel (kanjivg.tagaini.net) | CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/ | 이 앱에 나오는 글자만 골라 좌표를 소수 한 자리로 줄이고 JSON 으로 묶음, 가나 · 々 등을 더함 |
-| `en-voc-*.json` (`LV_VOC`, 영어 과정 레벨 단어) | 낱말 고르기: wordfreq © Robyn Speer (데이터 CC BY-SA 4.0) 빈도 상위 원형 8,000개 · 원형 묶기 simplemma (MIT) · wordfreq includes data from SUBTLEX — credit to the SUBTLEX authors; SUBTLEX is freely available data. wordfreq also includes data from OpenSubtitles and Google Books. | CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ | AI 가 CEFR 수준 · 학술 어휘 여부를 판정(공식 목록 아님) · 뜻 · 예문 · 일본어 번역은 AI 가 새로 씀 |
+| `en-voc-*.json` (`LV_VOC`, 영어 과정 레벨 단어) | 낱말 고르기: wordfreq © Robyn Speer (데이터 CC BY-SA 4.0) 빈도 상위 원형 8,000개 · 원형 묶기 simplemma (MIT) · wordfreq includes data from SUBTLEX — credit to the SUBTLEX authors; SUBTLEX is freely available data. wordfreq also includes data from OpenSubtitles and Google Books. | CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ | AI가 난이도 단계 · 학술 어휘 여부를 판정(공식 목록 아님) · 뜻 · 예문 · 일본어 번역은 AI 가 새로 씀 |
 | `zh-stroke-*.json` (`STROKE_B64`, 중국어 획순) | Make Me a Hanzi (github.com/skishore/makemeahanzi) graphics.txt — Arphic PL KaitiM GB · Arphic PL UKai 글꼴에서 만든 자료 | Arphic Public License — 전문 `ARPHICPL.TXT` | 이 앱의 중국어 자료에 나오는 글자의 줄만 골라 그대로(줄 안은 바꾸지 않음) gzip · base64 로 묶음. 바꾼 내력은 `hanzi-stroke-README.md` |
 
 원 자료의 저작자는 이 앱과 관계가 없으며 이 앱을 보증하지 않습니다. 자료에는 어떤 보증도 없습니다.
