@@ -27,6 +27,8 @@ Arphic PL KaitiM GB and Arphic PL UKai and distributed under the **Arphic Public
 - 2026-11-17: a new level-word example sentence (压迫 · 坐姿) needed one more character (姿); the selection was recomputed from the original graphics.txt and earlier lines were kept: 2,958 characters. The lines themselves are unchanged.
 - 2026-11-17 (later): the note on Taiwan readings in the app now names its source dictionary, which needed three more characters (灣 · 編 · 辭); the selection was recomputed from the original graphics.txt and earlier lines were kept: 2,961 characters in total. The lines themselves are still copied unchanged.
 - 2026-12-03: new Chinese sentences and screen text (first-steps and everyday-life material) needed 12 more characters (側 傳 厢 抖 搐 築 籤 臟 藍 詢 諮 釦); the 12 lines were taken from the original graphics.txt and added, and no earlier line was removed: 2,973 characters in total. The lines themselves are still copied unchanged.
+- 2026-12-07: a writing-check rule for Chinese (words in which a character is not counted as casual speech) needed 2 more characters (棒 绒); the 2 lines were taken from the original graphics.txt and added, and no earlier line was removed: 2,975 characters in total. The lines themselves are still copied unchanged.
+- 2026-12-23: rewritten Chinese example sentences and Taiwan wording needed 2 more characters (帳 盔); the 2 lines were taken from the original graphics.txt and added, and no earlier line was removed: 2,977 characters in total. The lines themselves are still copied unchanged.
 
 ## License
 

@@ -11,16 +11,16 @@
  "en": [
   {
    "k": "en-voc",
-   "sha": "3260e3a5c09f82ea1e75d65af587ec399cdc8afb22626aa744ee8f9382f78b3f",
-   "n": 2063581,
+   "sha": "71342bcd1241f77e2147c36ab13d725ffefdbca82e2227eec9e422d5d125134f",
+   "n": 2069445,
    "w": "레벨 단어(wordfreq)"
   }
  ],
  "zh": [
   {
    "k": "zh-stroke",
-   "sha": "47fe24972d097f998cfb7ae8fc529def9556c930f9bca665244e647a56835ccd",
-   "n": 4572156,
+   "sha": "c747677f08e5fad83ea1912e02dbb3ca173e730cf17afde825de0d3175b5ac24",
+   "n": 4578968,
    "w": "획순(Make Me a Hanzi)"
   }
  ]

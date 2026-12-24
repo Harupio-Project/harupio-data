@@ -2,6 +2,8 @@
  "v": 1,
  "packs": [
   {
+   "lo": 4,
+   "hi": 8,
    "id": "ko-2026-11",
    "date": "2026-11-01",
    "title": {
@@ -10,9 +12,9 @@
     "ja": "2026年11月・仕事と勉強"
    },
    "n": 30,
-   "bytes": 38749,
-   "sha": "7ca1c5cf91662effb77b7f286305b8988dea26c9919320bdb3727bc51cd5bd54",
-   "sig": "20x/21CKuLODD3it3GTv62XXVto5oEnjZ3ZNbHkHvp/vw8f763MdcSBdhZt36GwPgroVwjK+QEUSoIhPDCuzDw=="
+   "bytes": 38829,
+   "sha": "17011c87018873a4604686ffaa613ab49f0cde37f0a5980b545015367dc58600",
+   "sig": "HA3Zv1CtStQDUGrRtCQIyr8KxmTum1Jx9aNS+e5u5iP36wL0Tc3QFQGIQZbzEexCAQkf1BV2e3BjyRDuCMe5BA=="
   }
  ]
 }
