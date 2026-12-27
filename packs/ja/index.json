@@ -1,20 +1,4 @@
 {
  "v": 1,
- "packs": [
-  {
-   "lo": 3,
-   "hi": 6,
-   "id": "ja-2026-11",
-   "date": "2026-11-01",
-   "title": {
-    "ko": "2026년 11월 · 일과 공부",
-    "en": "November 2026 · Work and study",
-    "ja": "2026年11月・仕事と勉強"
-   },
-   "n": 30,
-   "bytes": 36278,
-   "sha": "ab677f780cbca839d297af7706f3bffab1cde5d0a3ba2dd917ecfa2d7e5c5589",
-   "sig": "D1Vd54doMMnV7pWJzbbhwrZLXN/6vtB2zBDlAhY0IzXJs0CoGiE/3q/rR8C2mJXlm4bMR0HGXALGU97FjZoKDQ=="
-  }
- ]
+ "packs": []
 }
