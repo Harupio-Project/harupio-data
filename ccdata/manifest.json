@@ -2,8 +2,8 @@
  "ja": [
   {
    "k": "ja-stroke",
-   "sha": "c65496ffbfbee2d7a59de9284b1195beb6a2dedb5381f2fa218b8fb2e9b0a042",
-   "n": 917437,
+   "sha": "823a0c66d066bd9c91ff2dc81bb42a2336fc48baefde0e8bc66d0c4da5b7ed07",
+   "n": 920669,
    "w": "획순(KanjiVG)"
   }
  ],
@@ -11,16 +11,16 @@
  "en": [
   {
    "k": "en-voc",
-   "sha": "231ab1281f1a98df3b2034486ada5736d339933fb18207a4838104aba59403a0",
-   "n": 2069840,
+   "sha": "113eac8b8759701d49005f61e433a1a0f47fa15c2d5fd38eb882ae7d17731b71",
+   "n": 2069811,
    "w": "레벨 단어(wordfreq)"
   }
  ],
  "zh": [
   {
    "k": "zh-stroke",
-   "sha": "c747677f08e5fad83ea1912e02dbb3ca173e730cf17afde825de0d3175b5ac24",
-   "n": 4578968,
+   "sha": "effc7a8f4d448aa95fcda0da0f334e0c74ca1b4cbbd019178e90ec2d566b65e8",
+   "n": 4581540,
    "w": "획순(Make Me a Hanzi)"
   }
  ]
